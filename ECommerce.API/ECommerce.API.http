@@ -1,0 +1,17 @@
+@ECommerce.API_HostAddress = http://localhost:5151
+@Id=5
+GET {{ECommerce.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### Get All Products 
+GET {{ECommerce.API_HostAddress}}/api/Products
+
+### Get All Products Types 
+GET {{ECommerce.API_HostAddress}}/api/Products/Types
+
+### Get All Products Brands
+GET {{ECommerce.API_HostAddress}}/api/Products/Brands
+
+### Get Product By Id
+GET {{ECommerce.API_HostAddress}}/api/Products/{{Id}}
+
